@@ -1,0 +1,74 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0; padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+.container {
+  background: rgba(255,255,255,0.1);
+  padding: 30px 40px;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  text-align: center;
+}
+h1 {
+  margin-bottom: 25px;
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+input[type="text"] {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+input[type="text"]:focus {
+  box-shadow: 0 0 8px #7f5af0;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+button {
+  background: #7f5af0;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: #5a3ebf;
+}
+#output {
+  margin-top: 25px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.3);
+}
+#output h3 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+#output p {
+  margin: 6px 0;
+  font-size: 1.1rem;
+}
